@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: topazjewellery
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
